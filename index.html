@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit Shift</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="startScreen" class="overlay">
+    <h1 class="title">ORBIT SHIFT</h1>
+    <p class="subtitle">ESQUIVA LOS BLOQUES</p>
+    <div class="instructions">
+      <p><span class="key">← →</span> o <span class="key">A D</span> para rotar</p>
+      <p><span class="key">ESPACIO</span> para empezar</p>
+    </div>
+    <div class="high-score">
+      RECORD: <span id="startHighScore">0</span>
+    </div>
+  </div>
+
+  <div id="gameOverScreen" class="overlay hidden">
+    <h1 class="title game-over-title">GAME OVER</h1>
+    <p class="distance-text">DISTANCIA: <span id="finalDistance">0</span>m</p>
+    <p class="score-text">RECORD: <span id="finalScore">0</span>m</p>
+    <p class="restart-text"><span class="key">ESPACIO</span> para reiniciar</p>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
